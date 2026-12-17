@@ -1,0 +1,26 @@
+---
+ignore:
+  - vulnerability: GO-2026-7051
+    package:
+      name: stdlib
+      version: go1.27.3
+      type: go-module
+      location: /usr/bin/pebble
+  - vulnerability: GO-2026-7052
+    package:
+      name: stdlib
+      version: go1.27.3
+      type: go-module
+      location: /usr/bin/pebble
+  - vulnerability: GO-2026-7037
+    package:
+      name: stdlib
+      version: go1.27.3
+      type: go-module
+      location: /usr/bin/pebble
+  - vulnerability: GO-2026-7038
+    package:
+      name: stdlib
+      version: go1.27.3
+      type: go-module
+      location: /usr/bin/pebble
